@@ -6,5 +6,5 @@
 
 ## [Members]
 
-## [Reference]
+## [Reference](https://github.com/junnie082/Quoridor/wiki/Reference)
 
