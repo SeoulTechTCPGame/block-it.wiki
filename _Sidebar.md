@@ -2,7 +2,7 @@
 
 ## [Meetings]
 
-## [Plan]
+## [Plans]
 
 ## [Members]
 
