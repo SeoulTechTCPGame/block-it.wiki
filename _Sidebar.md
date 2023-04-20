@@ -1,10 +1,10 @@
-## [홈](https://github.com/junnie082/Quoridor/wiki)
+## [Home](https://github.com/junnie082/Quoridor/wiki)
 
-## 회의록
+## [Meetings]
 
-## 기획
+## [Plan]
 
-## 멤버 활동 문서
+## [Members]
 
-## 래퍼런스
+## [Reference]
 
