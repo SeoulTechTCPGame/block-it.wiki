@@ -23,4 +23,73 @@ $L_i\left(\theta_i\right)=\mathbb{E}_{\left(s,a,r,s'\right)  \sim  U(D)}\left[\l
 또한 $\theta^-_i$는 네트워크의 파라미터 이며 $target$값을 계산하기 위해 $iteration$ $i$에 사용된다.<br>
 
 ## 의사 코드 설명
-****
+**Algorithm: DQN with experience replay.**<br>
+Initialize replay memory D to capacity N<br>
+Initialize target action-value function $Q$ with random weights $\theta$<br>
+Initialize action-value function $\hat{Q}$ with weights $\theta^- = \theta$ <br>
+**For** $episode=1, M$ **do**<br>
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;Initailize sequence $s_1 = \set{x_1}$ and preprocessed sequence $\phi=\phi(s_1)$<br>
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;**For** $t=1, T$ **do**<br>
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;With probability $\mathcal{E}$ select a random action $a_t$<br>
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;otherwise select $a_t = argmax_a Q(\phi(s_t),a;\theta)$<br>
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;Execute action $a_t$ in emulator and observe reward $r_t$ and image $x_{t+1}$<br>
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;Set $s_{t+1}=s_t,a_t,x_{t+1}$ and preprocess $\phi_{t+1}=\phi(s_{t+1})$<br>
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;Store transition $\left( \phi, a_t,r_t,\phi_{t+1} \right)$ in $D$<br>
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;Sample random minibatch of transitions $\left( \phi_j,a_j,r_j,\phi_{j+1}\right)$ from $D$<br>
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+
