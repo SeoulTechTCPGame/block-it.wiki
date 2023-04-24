@@ -20,6 +20,7 @@ DQN알고리즘은 관측 시퀀스에 따른 상관관계를 없애기 위해 r
 이 에이전트를 학습 시키기 위해서는 손실합수(=비용함수)가 필요한데 이 비용함수는 다음과 같다. <br><br>
 $L_i\left(\theta_i\right)=\mathbb{E}_{\left(s,a,r,s'\right)  \sim  U(D)}\left[\left( r+\gamma \underset{a'}{\max}Q(s',a';\theta^-_i - Q(s,a;\theta_i)\right)^2\right]$ <br><br>
 이 수식에서 $\gamma$는 현재 상태에서의 행동에 대한 보상의 예측값이 현재 상태와 멀어질수록 감소시키는 감소요인이 된다.<br>
-또한 $\theta^-_i$는 네트워크의 파라미터 이며 $target$값을 계산하기 위해 $iteration$ $i$에 사용된다.
+또한 $\theta^-_i$는 네트워크의 파라미터 이며 $target$값을 계산하기 위해 $iteration$ $i$에 사용된다.<br>
 
 ## 의사 코드 설명
+****
