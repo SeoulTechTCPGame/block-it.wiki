@@ -10,3 +10,4 @@ Welcome to the Quoridor wiki!
 # 멤버
 
 # 레퍼런스
+- [게임](https://github.com/junnie082/Quoridor/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EC%B0%B8%EA%B3%A0)
