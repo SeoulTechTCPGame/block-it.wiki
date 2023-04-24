@@ -83,7 +83,7 @@ Initialize action-value function $\hat{Q}$ with weights $\theta^- = \theta$ <br>
 &nbsp;
 &nbsp;
 &nbsp;
-&nbsp;Sample random minibatch of transitions $\left( \phi_j,a_j,r_j,\phi_{j+1}\right)$ from $D$<br>
+&nbsp;Sample random minibatch of transitions $\left( \phi_j,a_j,r_j,\phi_{j+1}\right)$ from $D$ <br>
 &nbsp;
 &nbsp;
 &nbsp;
@@ -91,5 +91,35 @@ Initialize action-value function $\hat{Q}$ with weights $\theta^- = \theta$ <br>
 &nbsp;
 &nbsp;
 &nbsp;
+&nbsp;**If** episode terminates at step j+1: Set $y_j=r_j$<br>
 &nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;**Else**: Set $y_j=r_j+\gamma max_a'\hat{Q}(\phi_{j+1},a';\theta^-)$<br>
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;Perform a gradient descent step on $(y_j-Q(\phi_j,a_j;\theta))^2$ with respect to the network parameters $\theta$<br>
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;Every $C$ steps reset $\hat{Q} = Q$<br>
+&nbsp;
+&nbsp;
+&nbsp;
+&nbsp;**End For**<br>
+**End For**
+
 
