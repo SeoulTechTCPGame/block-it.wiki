@@ -4,5 +4,9 @@ Welcome to the Quoridor wiki!
 ***
 # 회의록
 
-#
+# 기획서
 - [Quoridor Pseudo Code](https://github.com/junnie082/Quoridor/wiki/Quoridor-Pseudo-Code)
+
+# 멤버
+
+# 레퍼런스
