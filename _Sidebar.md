@@ -1,6 +1,6 @@
 ## [Home](https://github.com/junnie082/Quoridor/wiki)
 
-## [Meetings]
+## [Meetings](https://github.com/junnie082/Quoridor/wiki#회의록)
 
 ## [Plans]
 
