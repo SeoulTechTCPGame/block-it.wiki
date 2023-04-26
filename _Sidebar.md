@@ -6,5 +6,5 @@
 
 ## [Members]
 
-## [Reference](https://github.com/junnie082/Quoridor/wiki/Reference)
+## [Reference](https://github.com/junnie082/Quoridor/wiki#레퍼런스)
 
