@@ -1,10 +1,10 @@
-## [Home](https://github.com/junnie082/Quoridor/wiki)
+## 🏠 [Home](https://github.com/junnie082/Quoridor/wiki)
 
-## [Meetings](https://github.com/junnie082/Quoridor/wiki#회의록)
+## 📄 [Meetings](https://github.com/junnie082/Quoridor/wiki#회의록)
 
-## [Plans]
+## 📝 [Plans](https://github.com/junnie082/Quoridor/wiki#기획서)
 
-## [Members]
+## 🫂 [Members]
 
-## [Reference](https://github.com/junnie082/Quoridor/wiki#레퍼런스)
+## 🌐 [Reference](https://github.com/junnie082/Quoridor/wiki#레퍼런스)
 
