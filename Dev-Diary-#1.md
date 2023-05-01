@@ -11,6 +11,7 @@
 # In Progress
 
 # To Do
+- 전효정: 기획서 제출
 - 이상욱: 깃허브 유니티 기본 세팅 올리기, 모바일 환경 구축, .gitignore 파일 수정(test폴더 생성 후 ignore)
 
 ***
