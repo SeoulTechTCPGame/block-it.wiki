@@ -18,7 +18,7 @@
 # Participants
 * [김다은](https://github.com/Kimda99)
 * [이상욱](https://github.com/az0t0)
-* [이형진](https://github.com/lhjin0j)
+* [이형진](https://github.com/Lee-Hyeong-Jin)
 * [오성혁](https://github.com/seong0929)
 * [전효정](https://github.com/junnie082)
 
