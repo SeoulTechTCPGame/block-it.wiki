@@ -14,7 +14,7 @@
 # To Do
 - 전효정: 기획서 제출
 - 이상욱: 깃허브 유니티 기본 세팅 올리기, 모바일 환경 구축, .gitignore 파일 수정(test폴더 생성 후 ignore)
-- 이형진: 파이썬, C++ 네이밍
+- 이형진: 파이썬, C++ 네이밍 -> [네이밍](https://github.com/junnie082/Quoridor/discussions/5)
 
 ***
 # Participants
