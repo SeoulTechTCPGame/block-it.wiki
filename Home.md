@@ -1,6 +1,6 @@
 Welcome to the Quoridor wiki!
 
-[웅진씽크빅 제 3회 게임첼린지](https://wjtbgamechallenge.com/)
+[웅진씽크빅 제 3회 게임첼린지](https://wjtbgamechallenge.com/)  
 [GIGDC](https://www.gigdc.or.kr/)
 
 ***
