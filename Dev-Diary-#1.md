@@ -27,6 +27,7 @@
   - Require a pull r before merging
   - main - pr 규칙 -5인
   - dev - pr 규칙 -2인, code owner review
+- [브랜치 네이밍 규칙](https://github.com/junnie082/block-it/issues/6)
 
 - Figma 검토
 - 이름 정함 : Block It! (Copyright issue)
