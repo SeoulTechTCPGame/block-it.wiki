@@ -32,7 +32,7 @@
 - 이름 정함 : Block It! (Copyright issue)
 
 # To Do
-- 전효정: 기획서 작성 및 제출, ReadMe작성
+- 전효정: 기획서 작성 및 제출, ReadMe작성, 다음 회의 투표 올리기
 - 이상욱: 깃허브 유니티 기본 세팅 올리기, 모바일 환경 구축, .gitignore 파일 수정(test폴더 생성 후 ignore)
 - 이형진: DQN 형진 - 매커니즘 설명 + in output 정리하라 지시, unity와 파이썬 연결
 
