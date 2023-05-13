@@ -6,6 +6,8 @@ Welcome to the Quoridor wiki!
 ***
 # 회의록
 - [회의록 #1](https://github.com/junnie082/Quoridor/wiki/Dev-Diary-%231)
+- [회의록 #2](https://github.com/junnie082/block-it/wiki/Dev-Diary-%232)
+
 # 기획서
 - [Quoridor Pseudo Code](https://github.com/junnie082/Quoridor/wiki/Quoridor-Pseudo-Code)
 
