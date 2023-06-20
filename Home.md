@@ -10,6 +10,8 @@ Welcome to the Quoridor wiki!
 - [회의록 #3](https://github.com/junnie082/block-it/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%233)
 - [회의록 #4](https://github.com/junnie082/block-it/wiki/회의록-%234)
 
+# 조별 소회의록
+
 # 기획서
 - [Quoridor Pseudo Code](https://github.com/junnie082/Quoridor/wiki/Quoridor-Pseudo-Code)
 
