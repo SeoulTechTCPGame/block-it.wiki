@@ -14,6 +14,7 @@ Welcome to the Quoridor wiki!
 - [Quoridor Pseudo Code](https://github.com/junnie082/Quoridor/wiki/Quoridor-Pseudo-Code)
 
 # 멤버
+- [각자 개발 블로그](https://github.com/junnie082/block-it/wiki/%EA%B0%9C%EB%B0%9C-%EB%B8%94%EB%A1%9C%EA%B7%B8)
 
 # 레퍼런스
 - [참고 게임](https://github.com/junnie082/Quoridor/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EC%B0%B8%EA%B3%A0) 
