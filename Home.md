@@ -12,6 +12,9 @@ Welcome to the Quoridor wiki!
 
 # 조별 소회의록
 
+- [김다은, 전효정 소회의록 #1] (https://github.com/junnie082/block-it/wiki/%5B김다은,-전효정%5D-소회의록-%231)
+
+
 # 기획서
 - [Quoridor Pseudo Code](https://github.com/junnie082/Quoridor/wiki/Quoridor-Pseudo-Code)
 
