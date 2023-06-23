@@ -14,6 +14,7 @@ Welcome to the Quoridor wiki!
 # 조별 소회의록
 
 ## 팀장 (전효정, 오성혁)
+- [소회의록 #1](https://github.com/junnie082/block-it/wiki/팀장-소회의록-%231.)
 
 ## 김다은, 전효정 팀
 
