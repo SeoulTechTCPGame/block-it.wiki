@@ -19,7 +19,7 @@ Welcome to the Quoridor wiki!
 ## 김다은, 전효정 팀
 
 - [소회의록 #1](https://github.com/junnie082/block-it/wiki/소회의록-%231.)
-- [소회의록 #2](https://github.com/junnie082/block-it/wiki/조1)-소회의록-%232.)
+- [소회의록 #2](https://github.com/junnie082/block-it/wiki/조1\)-소회의록-%232.)
 
 ## 오성혁, 이상욱, 이형진 팀
 
