@@ -22,8 +22,8 @@ Welcome to the Quoridor wiki!
 - [소회의록 #2](https://github.com/junnie082/block-it/wiki/조1\)-소회의록-%232.)
 
 ## 오성혁, 이상욱, 이형진 팀
-- [소회의록 #1](https://github.com/junnie082/block-it/wiki/%EC%A1%B02)-%EC%86%8C%ED%9A%8C%EC%9D%98%EB%A1%9D-%231)
-- [소회의록 #2](https://github.com/junnie082/block-it/wiki/%EC%A1%B02)-%EC%86%8C%ED%9A%8C%EC%9D%98%EB%A1%9D-%232)
+- [소회의록 #1](https://github.com/junnie082/block-it/wiki/%EC%A1%B02\)-%EC%86%8C%ED%9A%8C%EC%9D%98%EB%A1%9D-%231)
+- [소회의록 #2](https://github.com/junnie082/block-it/wiki/%EC%A1%B02\)-%EC%86%8C%ED%9A%8C%EC%9D%98%EB%A1%9D-%232)
 
 # 기획서
 - [Quoridor Pseudo Code](https://github.com/junnie082/Quoridor/wiki/Quoridor-Pseudo-Code)
