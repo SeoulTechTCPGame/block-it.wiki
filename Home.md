@@ -18,6 +18,7 @@ Welcome to the Quoridor wiki!
 
 ## 팀장 (전효정, 오성혁)
 - [소회의록 #1](https://github.com/junnie082/block-it/wiki/팀장-소회의록-%231.)
+- [소회의록 #2](https://github.com/SeoulTechTCPGame/block-it/wiki/소회의록-%232.)
 
 ## 김다은, 전효정 팀
 
