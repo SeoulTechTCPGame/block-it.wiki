@@ -13,6 +13,7 @@ Welcome to the Quoridor wiki!
 - [회의록 #6](https://github.com/SeoulTechTCPGame/block-it/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%236.)
 - [회의록 #7](https://github.com/SeoulTechTCPGame/block-it/wiki/회의록-%237.)
 - [회의록 #8](https://github.com/SeoulTechTCPGame/block-it/wiki/회의록-%238.)
+- [회의록 #9](https://github.com/SeoulTechTCPGame/block-it/wiki/회의록-%239.)
 
 # 조별 소회의록
 
