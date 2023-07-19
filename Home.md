@@ -38,8 +38,6 @@ Welcome to the Quoridor wiki!
 - [화면 구성](https://github.com/junnie082/block-it/wiki/%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1)
 - [게임 핵심 아이디어](https://github.com/junnie082/block-it/wiki/%EA%B2%8C%EC%9E%84-%ED%95%B5%EC%8B%AC-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4)
 
-# 멤버
-- [각자 개발 블로그](https://github.com/junnie082/block-it/wiki/%EA%B0%9C%EB%B0%9C-%EB%B8%94%EB%A1%9C%EA%B7%B8)
 
 # 레퍼런스
 - [참고 게임](https://github.com/junnie082/Quoridor/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EC%B0%B8%EA%B3%A0) 
