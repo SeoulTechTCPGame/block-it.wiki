@@ -28,6 +28,7 @@ Welcome to the Quoridor wiki!
 - [소회의록 #3](https://github.com/SeoulTechTCPGame/block-it/wiki/조1\)-소회의록-%233.)
 - [소회의록 #4](https://github.com/SeoulTechTCPGame/block-it/wiki/조1\)-소회의록-%234.)
 - [소회의록 #5](https://github.com/SeoulTechTCPGame/block-it/wiki/조1\)-소회의록-%235.)
+- [소회의록 #6](https://github.com/SeoulTechTCPGame/block-it/wiki/조1\)-소회의록-%236.)
 
 ## 오성혁, 이상욱, 이형진 팀
 - [소회의록 #1](https://github.com/junnie082/block-it/wiki/%EC%A1%B02\)-%EC%86%8C%ED%9A%8C%EC%9D%98%EB%A1%9D-%231)
