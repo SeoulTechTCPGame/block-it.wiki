@@ -49,7 +49,7 @@ Welcome to the Quoridor wiki!
 - [소회의록 #8](https://github.com/SeoulTechTCPGame/block-it/wiki/%EC%A1%B02\)-%EC%86%8C%ED%9A%8C%EC%9D%98%EB%A1%9D-%238)
 - [소회의록 #9](https://github.com/SeoulTechTCPGame/block-it/wiki/%EC%A1%B02\)-%EC%86%8C%ED%9A%8C%EC%9D%98%EB%A1%9D-%239)
 - [소회의록 #10](https://github.com/SeoulTechTCPGame/block-it/wiki/%EC%A1%B02\)-%EC%86%8C%ED%9A%8C%EC%9D%98%EB%A1%9D-%2310)
-- [소회의록 #11](https://github.com/SeoulTechTCPGame/block-it/wiki/%EC%A1%B02)-%EC%86%8C%ED%9A%8C%EC%9D%98%EB%A1%9D-%2311)
+- [소회의록 #11](https://github.com/SeoulTechTCPGame/block-it/wiki/%EC%A1%B02\)-%EC%86%8C%ED%9A%8C%EC%9D%98%EB%A1%9D-%2311)
 
 # 기획서
 - [Quoridor Pseudo Code](https://github.com/junnie082/Quoridor/wiki/Quoridor-Pseudo-Code)
