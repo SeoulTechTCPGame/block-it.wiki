@@ -61,7 +61,7 @@ Welcome to the Quoridor wiki!
 - [화면 구성](https://github.com/junnie082/block-it/wiki/%ED%99%94%EB%A9%B4-%EA%B5%AC%EC%84%B1)
 - [게임 핵심 아이디어](https://github.com/junnie082/block-it/wiki/%EA%B2%8C%EC%9E%84-%ED%95%B5%EC%8B%AC-%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4)
 - [언어 번역 구글 스프라이트시트](https://docs.google.com/spreadsheets/d/1Dsj19n_rK5MEaxfu_4dn2NMJHAj3pcd4A-eY-7MjJ2M/edit#gid=0)
--[Figma](https://www.figma.com/file/axcqNlMNnMknrpX1aesM97/Quoridor_English_Version?type=design&node-id=0-1&mode=design)
+- [Figma](https://www.figma.com/file/axcqNlMNnMknrpX1aesM97/Quoridor_English_Version?type=design&node-id=0-1&mode=design)
 
 # 레퍼런스
 - [참고 게임](https://github.com/junnie082/Quoridor/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EC%B0%B8%EA%B3%A0) 
