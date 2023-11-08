@@ -1,8 +1,4 @@
-Welcome to the Quoridor wiki!
-
-[웅진씽크빅 제 3회 게임챌린지](https://wjtbgamechallenge.com/)  
-[GIGDC](https://www.gigdc.or.kr/)
-
+Welcome to the Block It wiki!
 ***
 # 회의록
 - [회의록 #1](https://github.com/junnie082/Quoridor/wiki/Dev-Diary-%231)
