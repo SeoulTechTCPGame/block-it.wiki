@@ -23,6 +23,7 @@ Welcome to the Block It wiki!
 - [회의록 #19](https://github.com/SeoulTechTCPGame/block-it/wiki/회의록-%2319)
 - [회의록 #20](https://github.com/SeoulTechTCPGame/block-it/wiki/회의록-%2320)
 - [회의록 #21](https://github.com/SeoulTechTCPGame/block-it/wiki/회의록-%2321)
+- [회의록 #22](https://github.com/SeoulTechTCPGame/block-it/wiki/회의록-%2322)
 
 # 조별 소회의록
 
