@@ -1,4 +1,4 @@
-## 한 일
+# 한 일
 
 ## 갈등
 
@@ -10,5 +10,5 @@
 - az0t0
 - Lee-Hyeong-Jin
 
-### Github
+# Github
 [seong0929](https://github.com/seong0929)
