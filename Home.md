@@ -72,6 +72,7 @@ Welcome to the Block It wiki!
 
 # 회고록
 - [기록](https://github.com/SeoulTechTCPGame/block-it/wiki/%ED%9A%8C%EA%B3%A0-%EA%B8%B0%EB%A1%9D)
+- [seong0929](https://github.com/SeoulTechTCPGame/block-it/wiki/seong0929)
 
 # 레퍼런스
 - [참고 게임](https://github.com/junnie082/Quoridor/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EC%B0%B8%EA%B3%A0) 
