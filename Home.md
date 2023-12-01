@@ -70,6 +70,8 @@ Welcome to the Block It wiki!
 - [언어 번역 구글 스프라이트시트](https://docs.google.com/spreadsheets/d/1Dsj19n_rK5MEaxfu_4dn2NMJHAj3pcd4A-eY-7MjJ2M/edit#gid=0)
 - [Figma](https://www.figma.com/file/axcqNlMNnMknrpX1aesM97/Quoridor_English_Version?type=design&node-id=0-1&mode=design)
 
+# 회고록
+
 # 레퍼런스
 - [참고 게임](https://github.com/junnie082/Quoridor/wiki/%EB%94%94%EC%9E%90%EC%9D%B8-%EC%B0%B8%EA%B3%A0) 
 - [강화학습](https://github.com/junnie082/Quoridor/wiki/강화학습)
